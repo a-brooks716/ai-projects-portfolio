@@ -1,0 +1,73 @@
+{
+  "events": [
+    {
+      "title": "Flower Workshop",
+      "start": "2027-01-09T10:00:00-06:00",
+      "venue": "Maple Studio",
+      "city": "Example City",
+      "source": "https://example.com/event-a"
+    },
+    {
+      "title": " flower workshop ",
+      "start": "2027-01-09T10:00:00-06:00",
+      "venue": "MAPLE STUDIO",
+      "city": "Example City",
+      "source": "https://example.com/event-a-copy"
+    },
+    {
+      "title": "Flower Workshop",
+      "start": "2027-01-09T14:00:00-06:00",
+      "venue": "Maple Studio",
+      "city": "Example City",
+      "source": "https://example.com/event-a-afternoon"
+    },
+    {
+      "title": "Missing start",
+      "venue": "Maple Studio",
+      "city": "Example City",
+      "source": "https://example.com/missing"
+    }
+  ],
+  "rsvps": [
+    {
+      "contact_code": "demo-001",
+      "party_size": 3
+    },
+    {
+      "contact_code": "DEMO-001",
+      "party_size": 3
+    },
+    {
+      "contact_code": "demo-002",
+      "party_size": 2
+    },
+    {
+      "contact_code": "demo-003",
+      "party_size": 0
+    },
+    {
+      "contact_code": "demo-004",
+      "party_size": 2
+    },
+    {
+      "contact_code": "demo-004",
+      "party_size": 4
+    }
+  ],
+  "metrics": [
+    {
+      "issue": "synthetic-1",
+      "delivered": 800,
+      "total_clicks": 40,
+      "unique_clicks": 25,
+      "website_sessions": 18
+    },
+    {
+      "issue": "synthetic-2",
+      "delivered": 850,
+      "total_clicks": 50,
+      "unique_clicks": 30,
+      "website_sessions": null
+    }
+  ]
+}

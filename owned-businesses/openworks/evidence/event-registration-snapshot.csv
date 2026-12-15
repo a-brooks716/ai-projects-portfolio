@@ -1,0 +1,4 @@
+event,event_date,snapshot_date,submission_rows,distinct_normalized_emails,requested_party_slots,attendance,publication_permission
+Movie on the Deck,2026-12-04,2026-12-14,19,19,62,not measured,obtain partner permission
+Family Paint + Sip,2026-12-11,2026-12-14,2,2,6,not measured,obtain partner permission
+Winter Wonderland,2026-12-19,2026-12-14,2,2,5,future event at snapshot,obtain partner permission
