@@ -4,7 +4,7 @@
 
 | Context | Role | Status | Stack |
 |---|---|---|---|
-| My local media brand (founded Feb 2025) | Founder; designed and built the skill | In use for twice-weekly issues | Claude skills, Beehiiv, ClickUp, web research |
+| My local media brand (founded Feb 2025) | Founder; designed and built the skill | In use for twice-weekly issues | ChatGPT skills, Claude skills, MCP connections to Beehiiv, ClickUp, web research |
 
 ## Problem
 
